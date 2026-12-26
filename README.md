@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/icon.svg" width="96" height="96" alt="Crossword-CS50AI icon"></p>
+
 <div align="center">
 
 # Crossword generator
